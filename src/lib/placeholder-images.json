@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "person-1",
+      "description": "Avatar placeholder for a resource person.",
+      "imageUrl": "https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjE4OTA0NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional headshot"
+    },
+    {
+      "id": "person-2",
+      "description": "Avatar placeholder for a resource person.",
+      "imageUrl": "https://images.unsplash.com/photo-1484863137850-59afcfe05386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2MTk3MTA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "person-3",
+      "description": "Avatar placeholder for a resource person.",
+      "imageUrl": "https://images.unsplash.com/photo-1542193810-9007c21cd37e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGVha2VyJTIwcHJvZmlsZXxlbnwwfHx8fDE3NjE5NzEzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "speaker profile"
+    },
+    {
+      "id": "person-4",
+      "description": "Avatar placeholder for a resource person.",
+      "imageUrl": "https://images.unsplash.com/photo-1729824186684-eaff43f7d1d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcm9mZXNzaW9uYWwlMjBhdmF0YXJ8ZW58MHx8fHwxNzYxOTcxMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional avatar"
+    },
+    {
+      "id": "person-5",
+      "description": "Avatar placeholder for a resource person.",
+      "imageUrl": "https://images.unsplash.com/photo-1509259609685-52f41e596caa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBsb29raW5nJTIwYXQlMjBjYW1lcmF8ZW58MHx8fHwxNzYxOTcxMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person looking at camera"
+    },
+    {
+      "id": "person-6",
+      "description": "Avatar placeholder for a resource person.",
+      "imageUrl": "https://images.unsplash.com/photo-1749762796541-e6111171e4ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhZHNob3QlMjBpbmRvb3J8ZW58MHx8fHwxNzYxOTcxMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headshot indoor"
+    }
+  ]
+}
